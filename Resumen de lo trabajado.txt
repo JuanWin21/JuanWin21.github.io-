@@ -1,0 +1,10 @@
+Este ejercicio se construye con tres archivos: index.html proporciona la estructura, 
+incluyendo secciones para contacto, experiencia, educación y habilidades. Script.js 
+contiene todo el contenido del CV en un objeto cvData (datos de contacto, experiencia, 
+educación y habilidades como Python, Excel, y 5 idiomas) y usa JavaScript para insertarlo 
+en el HTML al cargar la página. Finalmente, style.css aplica un diseño profesional, 
+limpio y centrado, utilizando colores (#0056b3) y flexbox para organizar el encabezado con la 
+información de contacto y una foto de perfil circular.
+
+He intendado implementar los tres idiomas que vimos en clase para dejar un trabajo y un aprendizaje completo.
+Personalmente opino que habria sido mas facil hacerlo solo con HTML y CSS, implementar JS fue un reto.
